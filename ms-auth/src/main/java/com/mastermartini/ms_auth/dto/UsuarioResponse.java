@@ -1,0 +1,20 @@
+package com.mastermartini.ms_auth.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+public class UsuarioResponse {
+    private Long id;
+    private String nombre;
+    private String correo;
+    private String telefono;
+    private String rutEmpresa;
+    private String fotoUrl;
+    private String rol;
+}

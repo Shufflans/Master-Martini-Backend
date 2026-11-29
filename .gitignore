@@ -1,0 +1,16 @@
+# Secretos y variables de entorno
+.env
+*.env
+!.env.example
+
+# Compilados de Java / Maven
+target/
+*.jar
+*.war
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
