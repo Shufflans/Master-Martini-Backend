@@ -1,0 +1,32 @@
+server:
+  port: ${SERVER_PORT:8082}
+
+spring:
+  application:
+    name: ms-academia
+  config:
+    import: "optional:file:.env[.properties],optional:file:ms-academia/.env[.properties]"
+
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        default_schema: academia_schema
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    default-schema: academia_schema
+    schemas: academia_schema
+    create-schemas: true
+
+jwt:
+  secret: ${JWT_SECRET}
