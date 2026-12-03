@@ -30,3 +30,11 @@ spring:
 
 jwt:
   secret: ${JWT_SECRET}
+
+aws:
+  access-key-id: ${AWS_ACCESS_KEY_ID:}
+  secret-key: ${AWS_SECRET_KEY:}
+  session-token: ${AWS_SESSION_TOKEN:}
+  region: ${AWS_REGION:us-east-1}
+  s3:
+    bucket: ${AWS_S3_BUCKET:master-martini-videos-2026}
